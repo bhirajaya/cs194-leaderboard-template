@@ -1,16 +1,37 @@
 [green_agent]
-agentbeats_id = ""
-env = { API_KEY = "${GITHUB_SECRET_NAME}", LOG_LEVEL = "INFO" }
+agentbeats_id = "019b4ea2-002b-71a3-8fb3-eebcf39a2ddc"
+env = { OPENAI_API_KEY = "${OPENAI_API_KEY}", LOG_LEVEL = "INFO" }
 
 [[participants]]
 agentbeats_id = ""
-name = "role_1_name"
+name = "player 1"
 env = {}
 
 [[participants]]
 agentbeats_id = ""
-name = "role_2_name"
+name = "player 2"
+env = {}
+
+[[participants]]
+agentbeats_id = ""
+name = "player 3"
+env = {}
+
+[[participants]]
+agentbeats_id = ""
+name = "player 4"
+env = {}
+
+[[participants]]
+agentbeats_id = ""
+name = "player 5"
+env = {}
+
+[[participants]]
+agentbeats_id = ""
+name = "player 6"
 env = {}
 
 [config]
 # Add your assessment config here
+challenge = "Hexagon CTF Battle Royale"
